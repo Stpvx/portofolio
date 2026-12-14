@@ -68,6 +68,41 @@ Buka project → tab **Deployments** → pilih deployment → menu **⋯** →
 **Redeploy**. Berguna kalau kamu mengganti environment variable atau ingin
 build ulang tanpa mengubah kode.
 
+## 7. Pasang portfolio di WordPress.com
+
+Cara paling aman dan gratis: tampilkan portfolio di Vercel, lalu beri link dari
+WordPress. Jangan pakai iframe di paket Free — WordPress.com Free menghapus tag
+`<iframe>` dan `<script>` saat halaman disimpan.
+
+### A. Tambah link di menu WordPress
+
+1. Buka dashboard WordPress.com → **Appearance** → **Editor** (Site Editor).
+2. Pilih **Navigation** (atau buka template Header).
+3. Klik **+** → **Custom Link**.
+4. Isi:
+   - **Label:** `Portfolio`
+   - **URL:** `https://<nama-project>.vercel.app`
+5. Simpan, lalu buka situs untuk mengecek menunya.
+
+Kalau memakai WP Admin klasik: **Appearance** → **Menus** → **Add Custom
+Link** → masukkan URL → **Add to Menu** → **Save Menu**.
+
+### B. Tambah tombol di halaman
+
+1. **Pages** → **Add Page**.
+2. Tambahkan block **Button**.
+3. Tempel URL Vercel dan ubah teksnya menjadi `View Portfolio`.
+4. **Publish**.
+
+### C. Domain sendiri
+
+- Domain yang diarahkan ke Vercel memakai **A record** `76.76.21.21` atau
+  **CNAME** `cname.vercel-dns.com` (lihat langkah 4).
+- WordPress.com tetap bisa diakses lewat subdomain `namasitus.wordpress.com`
+  atau subdomain lain seperti `blog.domain.com`.
+- Custom domain di WordPress.com memerlukan paket berbayar, jadi tidak perlu
+  membayar dua kali kalau domain utama sudah diarahkan ke Vercel.
+
 ## Alternatif: lewat Vercel CLI
 
 ```bash
