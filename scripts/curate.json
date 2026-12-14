@@ -1,0 +1,121 @@
+{
+  "source": "C:/Users/Stpvx242/Desktop/ASET",
+  "hero": {
+    "outputDir": "hero",
+    "items": [
+      { "id": "hero-banner", "file": "Landscape banner with myself.jpeg", "width": 1200, "quality": 80 },
+      { "id": "hero-award", "file": "foto depan sekolah.JPG", "width": 1200, "quality": 80 }
+    ]
+  },
+  "graphics": {
+    "sourceDir": "Graphics Design & Photoshop Projects",
+    "outputDir": "work/graphics",
+    "width": 1400,
+    "quality": 72,
+    "items": [
+      { "id": "gfx-ntapzup-logo", "file": "Logo NtapzUp Portrait (Logo untuk shopee ke-2).png" },
+      { "id": "gfx-ntapzup-logo-alt", "file": "Copy of Logo NtapzUp Portrait (Logo olshop ke-2).png" },
+      { "id": "gfx-beats-circle", "file": "Thebeatsgroove logo circle.png" },
+      { "id": "gfx-stpvx-logo", "file": "logo stpvx242.png" },
+      { "id": "gfx-iltu-esport", "file": "LOGO TIM ESPORT MOBILE LEGEND - ILTU.jpg" },
+      { "id": "gfx-porprov-philosophy", "file": "FILOSOFI LOGO PORPROV VIII JATIM 2023 (Stephen jonathan onggowarsito).png" },
+      { "id": "gfx-mentor-isb", "file": "Remake Logo Mentor ISB.png" },
+      { "id": "gfx-mockup-akaza", "file": "Copy of MOCKUP Akaza BELAKANG KAOS HITAM TRANSPARAN.png" },
+      { "id": "gfx-mockup-saitama", "file": "Copy of MOCKUP Saitama DEPAN TRANSPARAN.png" },
+      { "id": "gfx-mockup-kuromi", "file": "Copy of MOCKUP Kuromi DEPAN TRANSPARAN.png" },
+      { "id": "gfx-mockup-zero-two", "file": "Copy of MOCKUP zero two T-SHIRT BELAKANG TRANSPARAN.png" },
+      { "id": "gfx-product-kuromi", "file": "Copy of FOTO PRODUK SHOPEE #1 kuromi.png" },
+      { "id": "gfx-product-aetherwing", "file": "Copy of FOTO PRODUK SHOPEE #2 aetherwing.png" },
+      { "id": "gfx-poster-benteng", "file": "Poster Benteng Kedung Cowek - MENJADI INDONESIA.png" },
+      { "id": "gfx-poster-benteng-trial", "file": "Poster Benteng Kedung Cowek - Trial Version.png" },
+      { "id": "gfx-poster-bung-tomo", "file": "Stephen - Poster Bung Tomo - PANCASILA.png" },
+      { "id": "gfx-poster-mangkujiwo", "file": "LOMBA POSTER MANGKUJIWO 2.png" },
+      { "id": "gfx-dbd-thumbnail", "file": "DBD Thumbnail.png" },
+      { "id": "gfx-isbonding-carousel", "file": "ISBONDING INSTAGRAM 3 SLIDES.png" },
+      { "id": "gfx-yt-banner", "file": "banner yt thebeatsgrooves copy.png" }
+    ]
+  },
+  "photography": {
+    "sourceDir": "Photograph",
+    "outputDir": "work/photography",
+    "width": 1600,
+    "quality": 72,
+    "items": [
+      { "id": "pho-dsc06888", "file": "DSC06888.jpg" },
+      { "id": "pho-dsc06945", "file": "DSC06945.jpg" },
+      { "id": "pho-dsc07059", "file": "DSC07059.jpg" },
+      { "id": "pho-dsc07342", "file": "DSC07342.jpg" },
+      { "id": "pho-dsc07396", "file": "DSC07396.jpg" },
+      { "id": "pho-dsc07401", "file": "DSC07401.jpg" },
+      { "id": "pho-dsc07563", "file": "DSC07563.jpg" },
+      { "id": "pho-dsc07652", "file": "DSC07652.JPG" },
+      { "id": "pho-dsc07653", "file": "DSC07653.JPG" },
+      { "id": "pho-dsc07741", "file": "DSC07741.JPG" },
+      { "id": "pho-dsc07832", "file": "DSC07832.JPG" },
+      { "id": "pho-dsc07875", "file": "DSC07875.jpg" }
+    ]
+  },
+  "editing": {
+    "sourceDir": "Photograph + Edited Projects",
+    "outputDir": "work/editing",
+    "width": 1400,
+    "quality": 70,
+    "items": [
+      { "id": "edt-jdr04846", "file": "JDR04846.jpg" },
+      { "id": "edt-jdr04852", "file": "JDR04852.jpg" },
+      { "id": "edt-jdr04865", "file": "JDR04865.jpg" },
+      { "id": "edt-jdr04873", "file": "JDR04873.jpg" },
+      { "id": "edt-jdr04899", "file": "JDR04899.jpg" },
+      { "id": "edt-jdr04904", "file": "JDR04904.jpg" },
+      { "id": "edt-dsc8503", "file": "_DSC8503.jpg" },
+      { "id": "edt-dsc8511", "file": "_DSC8511.jpg" },
+      { "id": "edt-dsc8523", "file": "_DSC8523.jpg" },
+      { "id": "edt-dsc8529", "file": "_DSC8529.jpg" },
+      { "id": "edt-dsc8622", "file": "_DSC8622.jpg" },
+      { "id": "edt-dsc8633", "file": "_DSC8633.jpg" },
+      { "id": "edt-dsc8649", "file": "_DSC8649.jpg" },
+      { "id": "edt-dsc8657", "file": "_DSC8657.jpg" },
+      { "id": "edt-dsc8662", "file": "_DSC8662.jpg" },
+      { "id": "edt-dsc8671", "file": "_DSC8671.jpg" },
+      { "id": "edt-dsc8679", "file": "_DSC8679.jpg" },
+      { "id": "edt-dsc8844", "file": "_DSC8844 (1).jpg" },
+      { "id": "edt-nature-1", "file": "Nature 1 - JatimPark 2.jpg" },
+      { "id": "edt-nature-2", "file": "Nature 2 - JatimPark 2.jpg" }
+    ]
+  },
+  "motion": {
+    "sourceDir": "Video Design Projects",
+    "outputDir": "work/motion",
+    "posterWidth": 960,
+    "clipSeconds": 6,
+    "clipWidth": 960,
+    "crf": 30,
+    "items": [
+      { "id": "mot-ads-1", "file": "ADS 1.mp4", "start": 2 },
+      { "id": "mot-matcha-stop-motion", "file": "Matcha Stop Motion 2.mp4", "start": 2 },
+      { "id": "mot-minecraft-animation", "file": "Chinese Project Minecraft Animation.mp4", "start": 8 },
+      { "id": "mot-minecraft-tiktok", "file": "MINECRAFT ANIMATION TIKTOK EDIT.mp4", "start": 3 },
+      { "id": "mot-food-ad", "file": "Iklan Makanan Selling Day.mp4", "start": 3 },
+      { "id": "mot-renang-ad", "file": "renang ads .mp4", "start": 2 },
+      { "id": "mot-backrooms-2", "file": "vidio backrooms part 2.mp4", "start": 5 },
+      { "id": "mot-motion-graphic", "file": "fa837e0168435e6a677d9adc7cfddf56.mp4", "start": 4 }
+    ]
+  },
+  "certificates": {
+    "sourceDir": "Sertifikat-Sertifikat",
+    "outputDir": "certificates",
+    "width": 1000,
+    "quality": 72,
+    "items": [
+      { "id": "cert-python", "file": "Stephen Jonathan Onggowarsito - Python.png" },
+      { "id": "cert-intro-programming", "file": "Stephen Jonathan Onggowarsito - Intro to Programming.png" },
+      { "id": "cert-ideanation", "file": "Stephen Jonathan Onggowarsito - Sertifikat Peserta IDEANATION 2024.png" },
+      { "id": "cert-main", "file": "Stephen Jonathan Onggowarsito.png" },
+      { "id": "cert-design-1", "file": "ChatGPT Image Jun 16, 2026, 01_13_46 PM.png" },
+      { "id": "cert-design-2", "file": "ChatGPT Image Jun 16, 2026, 01_19_13 PM.png" },
+      { "id": "cert-design-3", "file": "ChatGPT Image Jun 16, 2026, 01_23_00 PM.png" },
+      { "id": "cert-design-4", "file": "ChatGPT Image Jun 16, 2026, 01_24_51 PM.png" },
+      { "id": "cert-photo", "file": "IMG-20240611-WA0005.jpg" }
+    ]
+  }
+}

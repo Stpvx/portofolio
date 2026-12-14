@@ -1,0 +1,2106 @@
+{
+ "source": "C:\\Users\\Stpvx242\\Desktop\\ASET",
+ "generated": "2026-12-14",
+ "totals": {
+  "files": 223,
+  "GB": 10.24,
+  "images": 176,
+  "videos": 31,
+  "pdfs": 16,
+  "other": 0,
+  "pil": true
+ },
+ "folders": {
+  "root": {
+   "count": 2,
+   "bytes": 16997481,
+   "by_ext": {
+    "jpeg": 1,
+    "jpg": 1
+   },
+   "by_orientation": {
+    "landscape": 2
+   },
+   "items": [
+    {
+     "name": "Landscape banner with myself.jpeg",
+     "bytes": 2546793,
+     "ext": "jpeg",
+     "w": 2688,
+     "h": 1512,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    },
+    {
+     "name": "foto depan sekolah.JPG",
+     "bytes": 14450688,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 4000,
+     "aspect": 1.5,
+     "orientation": "landscape"
+    }
+   ]
+  },
+  "Graphics Design & Photoshop Projects": {
+   "count": 61,
+   "bytes": 505343610,
+   "by_ext": {
+    "png": 56,
+    "jpg": 4,
+    "webp": 1
+   },
+   "by_orientation": {
+    "square": 25,
+    "portrait": 7,
+    "landscape": 29
+   },
+   "items": [
+    {
+     "name": "161fc0458b58b2200dedc6a0df1495869588660f.png",
+     "bytes": 7053630,
+     "ext": "png",
+     "w": 3840,
+     "h": 3840,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "808c91b820a77491608df8d621793cdb4c381ac7_s2_n3_y1.png",
+     "bytes": 3667957,
+     "ext": "png",
+     "w": 2160,
+     "h": 2700,
+     "aspect": 0.8,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #1 kuromi.png",
+     "bytes": 1238726,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #1 marine kitagawa.png",
+     "bytes": 1094682,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #1 saitama.png",
+     "bytes": 1286679,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #1 zero two.png",
+     "bytes": 1383347,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #2 aetherwing.png",
+     "bytes": 902077,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #2 kuromi.png",
+     "bytes": 1161925,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #2 marine kitagawa.png",
+     "bytes": 996290,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #2 saitama.png",
+     "bytes": 1141435,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #2 urban punk crocodile.png",
+     "bytes": 661932,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #2 zero two.png",
+     "bytes": 1221866,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #3 aetherwing.png",
+     "bytes": 844586,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #3 kuromi.png",
+     "bytes": 1153883,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #3 marine kitagawa.png",
+     "bytes": 1084806,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #3 saitama.png",
+     "bytes": 1289426,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #3 urban punk crocodile.png",
+     "bytes": 584084,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of FOTO PRODUK SHOPEE #3 zero two.png",
+     "bytes": 1378777,
+     "ext": "png",
+     "w": 1024,
+     "h": 1024,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of Logo NtapzUp Portrait (Logo olshop ke-2).png",
+     "bytes": 304980,
+     "ext": "png",
+     "w": 3000,
+     "h": 3000,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Copy of MOCKUP Akaza BELAKANG KAOS HITAM TRANSPARAN.png",
+     "bytes": 3404039,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Fantastic 4 DEPAN TRANSPARAN.png",
+     "bytes": 1667929,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Fantasttic 4 BELAKANG TRANSPARAN.png",
+     "bytes": 2305811,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Kamado BELAKANG TRANSPARAN.png",
+     "bytes": 2313045,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Kuromi BELAKANG TRANSPARAN.png",
+     "bytes": 2169562,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Kuromi DEPAN TRANSPARAN.png",
+     "bytes": 1806913,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Saitama BELAKANG TRANSPARAN.png",
+     "bytes": 2551419,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Saitama DEPAN TRANSPARAN.png",
+     "bytes": 1726744,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Superman BELAKANG TRANSPARAN.png",
+     "bytes": 1983365,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP Superman DEPAN TRANSPARAN.png",
+     "bytes": 1640685,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP aetherwing BELAKANG TRANSPARAN.png",
+     "bytes": 2609328,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP aetherwing DEPAN TRANSPARAN.png",
+     "bytes": 1838031,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP marine kitagawa BELAKANG TRANSPARAN.png",
+     "bytes": 2420040,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP marine kitagawa DEPAN TRANSPARAN.png",
+     "bytes": 1729877,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP urban punk crocodile BELAKANG TRANSPARAN.png",
+     "bytes": 2092154,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP urban punk crocodile DEPAN TRANSPARAN.png",
+     "bytes": 1644189,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP zero two DEPAN TRANSPARAN.png",
+     "bytes": 1702657,
+     "ext": "png",
+     "w": 2297,
+     "h": 1886,
+     "aspect": 1.218,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Copy of MOCKUP zero two T-SHIRT BELAKANG TRANSPARAN.png",
+     "bytes": 2793139,
+     "ext": "png",
+     "w": 2294,
+     "h": 1894,
+     "aspect": 1.211,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DBD Thumbnail.png",
+     "bytes": 1273836,
+     "ext": "png",
+     "w": 1280,
+     "h": 720,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    },
+    {
+     "name": "FILOSOFI LOGO PORPROV VIII JATIM 2023 (Stephen jonathan onggowarsito).png",
+     "bytes": 566240,
+     "ext": "png",
+     "w": 3508,
+     "h": 2480,
+     "aspect": 1.415,
+     "orientation": "landscape"
+    },
+    {
+     "name": "ISBONDING INSTAGRAM 3 SLIDES.png",
+     "bytes": 7902837,
+     "ext": "png",
+     "w": 3240,
+     "h": 1440,
+     "aspect": 2.25,
+     "orientation": "landscape"
+    },
+    {
+     "name": "LOGO TIM ESPORT MOBILE LEGEND - ILTU.jpg",
+     "bytes": 575255,
+     "ext": "jpg",
+     "w": 1500,
+     "h": 1500,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "LOMBA POSTER MANGKUJIWO 2.png",
+     "bytes": 9420505,
+     "ext": "png",
+     "w": 2480,
+     "h": 3508,
+     "aspect": 0.707,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Logo NtapzUp Portrait (Logo untuk shopee ke-2).png",
+     "bytes": 385104,
+     "ext": "png",
+     "w": 4500,
+     "h": 4500,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Poster Benteng Kedung Cowek - MENJADI INDONESIA.png",
+     "bytes": 83071305,
+     "ext": "png",
+     "w": 8100,
+     "h": 12300,
+     "aspect": 0.659,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Poster Benteng Kedung Cowek - Trial Version.png",
+     "bytes": 27738134,
+     "ext": "png",
+     "w": 8100,
+     "h": 12300,
+     "aspect": 0.659,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Remake Logo Mentor ISB.png",
+     "bytes": 9006367,
+     "ext": "png",
+     "w": 2500,
+     "h": 2500,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Selimut Custom 100 x 150cm.png",
+     "bytes": 132248008,
+     "ext": "png",
+     "w": 11811,
+     "h": 17717,
+     "aspect": 0.667,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Snap-Insta.to_622676487_18171963238383172_2516946612866716316_n.jpg",
+     "bytes": 59028,
+     "ext": "jpg",
+     "w": 1080,
+     "h": 608,
+     "aspect": 1.776,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Snap-Insta.to_627264741_18249809317293547_3351219439529758143_n.jpg.webp",
+     "bytes": 180478,
+     "ext": "webp",
+     "w": 1080,
+     "h": 1350,
+     "aspect": 0.8,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Stephen - Poster Bung Tomo - PANCASILA.png",
+     "bytes": 103298678,
+     "ext": "png",
+     "w": 8100,
+     "h": 12300,
+     "aspect": 0.659,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Thebeatsgroove logo circle.png",
+     "bytes": 228227,
+     "ext": "png",
+     "w": 2500,
+     "h": 2500,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Untitled-1.png",
+     "bytes": 2342763,
+     "ext": "png",
+     "w": 2000,
+     "h": 2000,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "banner untuk ridly 1.jpg",
+     "bytes": 1080246,
+     "ext": "jpg",
+     "w": 1920,
+     "h": 1080,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    },
+    {
+     "name": "banner untuk ridly 2.jpg",
+     "bytes": 2331126,
+     "ext": "jpg",
+     "w": 1920,
+     "h": 1080,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    },
+    {
+     "name": "banner yt thebeatsgrooves copy.png",
+     "bytes": 502704,
+     "ext": "png",
+     "w": 2560,
+     "h": 1440,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    },
+    {
+     "name": "foto kenangan graduation stephen copy.png",
+     "bytes": 35823693,
+     "ext": "png",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "kitakita.png",
+     "bytes": 10835662,
+     "ext": "png",
+     "w": 5120,
+     "h": 3420,
+     "aspect": 1.497,
+     "orientation": "landscape"
+    },
+    {
+     "name": "logo shopee vemeCT.png",
+     "bytes": 1049386,
+     "ext": "png",
+     "w": 512,
+     "h": 512,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "logo stpvx242.png",
+     "bytes": 4547230,
+     "ext": "png",
+     "w": 2428,
+     "h": 2388,
+     "aspect": 1.017,
+     "orientation": "square"
+    },
+    {
+     "name": "speed art mineimator v1.0 (fix) (1) copy.png",
+     "bytes": 2853246,
+     "ext": "png",
+     "w": 1920,
+     "h": 1080,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    },
+    {
+     "name": "sticker tiktok copy.png",
+     "bytes": 1173537,
+     "ext": "png",
+     "w": 1920,
+     "h": 1080,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    }
+   ]
+  },
+  "Photograph": {
+   "count": 15,
+   "bytes": 139972077,
+   "by_ext": {
+    "jpg": 15
+   },
+   "by_orientation": {
+    "landscape": 14,
+    "portrait": 1
+   },
+   "items": [
+    {
+     "name": "DSC06888.jpg",
+     "bytes": 6029312,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC06945.jpg",
+     "bytes": 7471104,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07059.jpg",
+     "bytes": 5603328,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07342.jpg",
+     "bytes": 3047424,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07396.jpg",
+     "bytes": 5439488,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07401.jpg",
+     "bytes": 3670016,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07563.jpg",
+     "bytes": 2162688,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07652.JPG",
+     "bytes": 16416768,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 4000,
+     "aspect": 1.5,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07653.JPG",
+     "bytes": 17432576,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 4000,
+     "aspect": 1.5,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07741.JPG",
+     "bytes": 22773760,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 4000,
+     "aspect": 1.5,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07832.JPG",
+     "bytes": 19890176,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 4000,
+     "aspect": 1.5,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07833.JPG",
+     "bytes": 21037056,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 4000,
+     "aspect": 1.5,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07875.jpg",
+     "bytes": 4489216,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "DSC07891.jpg",
+     "bytes": 4358144,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "IMG-20230119-WA0012.jpg",
+     "bytes": 151021,
+     "ext": "jpg",
+     "w": 853,
+     "h": 1280,
+     "aspect": 0.666,
+     "orientation": "portrait"
+    }
+   ]
+  },
+  "Photograph + Edited Projects": {
+   "count": 89,
+   "bytes": 749254674,
+   "by_ext": {
+    "jpg": 83,
+    "webp": 6
+   },
+   "by_orientation": {
+    "portrait": 11,
+    "landscape": 75,
+    "square": 3
+   },
+   "items": [
+    {
+     "name": "Foto untuk twibbon.jpg",
+     "bytes": 10275628,
+     "ext": "jpg",
+     "w": 4000,
+     "h": 6000,
+     "aspect": 0.667,
+     "orientation": "portrait"
+    },
+    {
+     "name": "JDR04846.jpg",
+     "bytes": 12223221,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04847.jpg",
+     "bytes": 9229275,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04849.jpg",
+     "bytes": 6835533,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04850.jpg",
+     "bytes": 10451999,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04852.jpg",
+     "bytes": 9519158,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04854.jpg",
+     "bytes": 6680402,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04861.jpg",
+     "bytes": 8228500,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04864.jpg",
+     "bytes": 8819163,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04865.jpg",
+     "bytes": 19661746,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04867.jpg",
+     "bytes": 8668249,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04869.jpg",
+     "bytes": 9629516,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04870.jpg",
+     "bytes": 4324433,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04873.jpg",
+     "bytes": 13969520,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04899.jpg",
+     "bytes": 21372967,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04900.jpg",
+     "bytes": 7263315,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04904.jpg",
+     "bytes": 20964856,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "JDR04905.jpg",
+     "bytes": 3978437,
+     "ext": "jpg",
+     "w": 3376,
+     "h": 3376,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Nature 1 - JatimPark 2.jpg",
+     "bytes": 9701046,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Nature 2 - JatimPark 2.jpg",
+     "bytes": 12220779,
+     "ext": "jpg",
+     "w": 6000,
+     "h": 3376,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Snap-Insta.to_619844961_17926418508054357_3945162172263958455_n.jpg",
+     "bytes": 317694,
+     "ext": "jpg",
+     "w": 1080,
+     "h": 1351,
+     "aspect": 0.799,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Snap-Insta.to_621458292_18069232766409561_4310841091331757703_n.jpg.webp",
+     "bytes": 125186,
+     "ext": "webp",
+     "w": 1080,
+     "h": 1350,
+     "aspect": 0.8,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Snap-Insta.to_624027135_18100828045879681_6910993138877809761_n.jpg",
+     "bytes": 112538,
+     "ext": "jpg",
+     "w": 1080,
+     "h": 1080,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Snap-Insta.to_624552024_18104585389773577_1571881902167163192_n.jpg",
+     "bytes": 130526,
+     "ext": "jpg",
+     "w": 1080,
+     "h": 720,
+     "aspect": 1.5,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Snap-Insta.to_624772642_18102924100833830_2676829782329492322_n.jpg.webp",
+     "bytes": 81408,
+     "ext": "webp",
+     "w": 1080,
+     "h": 1350,
+     "aspect": 0.8,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Snap-Insta.to_625035451_18102158725865246_6006052477381403397_n.jpg.webp",
+     "bytes": 129540,
+     "ext": "webp",
+     "w": 1080,
+     "h": 1350,
+     "aspect": 0.8,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Snap-Insta.to_634263186_18362276260165843_2581652922702475056_n.jpg.webp",
+     "bytes": 307362,
+     "ext": "webp",
+     "w": 1080,
+     "h": 1080,
+     "aspect": 1.0,
+     "orientation": "square"
+    },
+    {
+     "name": "Snap-Insta.to_649127358_17918048772124490_6870327908540311549_n.jpg",
+     "bytes": 72038,
+     "ext": "jpg",
+     "w": 1080,
+     "h": 607,
+     "aspect": 1.779,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Snap-Insta.to_650338249_18035203592787987_4592589749594018809_n.jpg.webp",
+     "bytes": 289724,
+     "ext": "webp",
+     "w": 1080,
+     "h": 1350,
+     "aspect": 0.8,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Snap-Insta.to_652767225_18071704286213361_4441863982782100735_n.jpg.webp",
+     "bytes": 159666,
+     "ext": "webp",
+     "w": 1080,
+     "h": 1350,
+     "aspect": 0.8,
+     "orientation": "portrait"
+    },
+    {
+     "name": "Snap-Insta.to_656363402_18135665701510647_7245010414720637440_n.jpg",
+     "bytes": 72968,
+     "ext": "jpg",
+     "w": 1080,
+     "h": 606,
+     "aspect": 1.782,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8503.jpg",
+     "bytes": 1670798,
+     "ext": "jpg",
+     "w": 3142,
+     "h": 1767,
+     "aspect": 1.778,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8507.jpg",
+     "bytes": 4147612,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8511.jpg",
+     "bytes": 6612023,
+     "ext": "jpg",
+     "w": 2760,
+     "h": 4912,
+     "aspect": 0.562,
+     "orientation": "portrait"
+    },
+    {
+     "name": "_DSC8516.jpg",
+     "bytes": 3507741,
+     "ext": "jpg",
+     "w": 2760,
+     "h": 4912,
+     "aspect": 0.562,
+     "orientation": "portrait"
+    },
+    {
+     "name": "_DSC8520.jpg",
+     "bytes": 6347036,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8523.jpg",
+     "bytes": 12809376,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8529.jpg",
+     "bytes": 13932599,
+     "ext": "jpg",
+     "w": 2544,
+     "h": 4526,
+     "aspect": 0.562,
+     "orientation": "portrait"
+    },
+    {
+     "name": "_DSC8622.jpg",
+     "bytes": 10878339,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8623.jpg",
+     "bytes": 11165859,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8624.jpg",
+     "bytes": 11305437,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8625 (1).jpg",
+     "bytes": 11404308,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8625 (2).jpg",
+     "bytes": 11353379,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8625.jpg",
+     "bytes": 11352283,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8626.jpg",
+     "bytes": 11347821,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8627.jpg",
+     "bytes": 9592861,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8628.jpg",
+     "bytes": 9286293,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8629.jpg",
+     "bytes": 9933678,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8630.jpg",
+     "bytes": 7704813,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8631.jpg",
+     "bytes": 8015290,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8632.jpg",
+     "bytes": 8042869,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8633.jpg",
+     "bytes": 8091596,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8634.jpg",
+     "bytes": 8011038,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8635.jpg",
+     "bytes": 8013243,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8649.jpg",
+     "bytes": 8283763,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8650.jpg",
+     "bytes": 8234320,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8651.jpg",
+     "bytes": 8476713,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8652.jpg",
+     "bytes": 8314290,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8653.jpg",
+     "bytes": 8619891,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8654.jpg",
+     "bytes": 8502617,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8655.jpg",
+     "bytes": 9844606,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8656.jpg",
+     "bytes": 10583254,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8657.jpg",
+     "bytes": 11312123,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8658.jpg",
+     "bytes": 10985229,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8659.jpg",
+     "bytes": 11635988,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8660.jpg",
+     "bytes": 10489742,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8661.jpg",
+     "bytes": 10733706,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8662.jpg",
+     "bytes": 13298629,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8663.jpg",
+     "bytes": 10705474,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8664.jpg",
+     "bytes": 13125918,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8665.jpg",
+     "bytes": 12909401,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8666.jpg",
+     "bytes": 12944464,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8667.jpg",
+     "bytes": 8340330,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8668.jpg",
+     "bytes": 8470952,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8669.jpg",
+     "bytes": 8395656,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8670.jpg",
+     "bytes": 8745198,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8671.jpg",
+     "bytes": 8703523,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8672.jpg",
+     "bytes": 8695469,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8673.jpg",
+     "bytes": 8376935,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8674.jpg",
+     "bytes": 8379540,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8675.jpg",
+     "bytes": 8395906,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8676.jpg",
+     "bytes": 8308972,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8677.jpg",
+     "bytes": 7929870,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8678.jpg",
+     "bytes": 7937876,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8679.jpg",
+     "bytes": 8000375,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8680.jpg",
+     "bytes": 8487448,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8681.jpg",
+     "bytes": 8814834,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8682.jpg",
+     "bytes": 8794377,
+     "ext": "jpg",
+     "w": 4912,
+     "h": 2760,
+     "aspect": 1.78,
+     "orientation": "landscape"
+    },
+    {
+     "name": "_DSC8844 (1).jpg",
+     "bytes": 5134600,
+     "ext": "jpg",
+     "w": 2760,
+     "h": 4912,
+     "aspect": 0.562,
+     "orientation": "portrait"
+    }
+   ]
+  },
+  "Sertifikat-Sertifikat": {
+   "count": 25,
+   "bytes": 26763912,
+   "by_ext": {
+    "pdf": 16,
+    "png": 8,
+    "jpg": 1
+   },
+   "by_orientation": {
+    "portrait": 1,
+    "landscape": 8
+   },
+   "items": [
+    {
+     "name": "Best 1st Stephen.pdf",
+     "bytes": 421031,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Certificate of Participation -  Stephen Jonathan Onggowarsito.pdf",
+     "bytes": 470397,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "ChatGPT Image Jun 16, 2026, 01_13_46 PM.png",
+     "bytes": 1088796,
+     "ext": "png",
+     "w": 1055,
+     "h": 1491,
+     "aspect": 0.708,
+     "orientation": "portrait"
+    },
+    {
+     "name": "ChatGPT Image Jun 16, 2026, 01_19_13 PM.png",
+     "bytes": 1495752,
+     "ext": "png",
+     "w": 1672,
+     "h": 941,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "ChatGPT Image Jun 16, 2026, 01_23_00 PM.png",
+     "bytes": 1881042,
+     "ext": "png",
+     "w": 1672,
+     "h": 941,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "ChatGPT Image Jun 16, 2026, 01_24_51 PM.png",
+     "bytes": 1670466,
+     "ext": "png",
+     "w": 1672,
+     "h": 941,
+     "aspect": 1.777,
+     "orientation": "landscape"
+    },
+    {
+     "name": "E Certificate International Property Business Plan Competition 2025 Imagine Losing To Us.pdf",
+     "bytes": 7059898,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "E-Certificate Stephen Jonathan Onggowarsito Webinar Marketing Properti.pdf",
+     "bytes": 268532,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "IMG-20240611-WA0005.jpg",
+     "bytes": 79227,
+     "ext": "jpg",
+     "w": 1600,
+     "h": 1132,
+     "aspect": 1.413,
+     "orientation": "landscape"
+    },
+    {
+     "name": "SERTIF LEUCREATION DESIGN 1.pdf.pdf",
+     "bytes": 1054240,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Sertifikat Peserta Mobile Legends Find IT! 2022_Stephen Jonathan O.pdf",
+     "bytes": 1273088,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Sertifikat RAMYEON-pages-278.pdf",
+     "bytes": 286318,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Sertifikat SAP Stephen Jonathan Onggowarsito.pdf",
+     "bytes": 1377808,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Stephen Jonathan Onggowarsito - Intro to Programming.png",
+     "bytes": 598437,
+     "ext": "png",
+     "w": 4800,
+     "h": 2960,
+     "aspect": 1.622,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Stephen Jonathan Onggowarsito - Python.png",
+     "bytes": 727986,
+     "ext": "png",
+     "w": 4800,
+     "h": 2960,
+     "aspect": 1.622,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Stephen Jonathan Onggowarsito - Sertifikat Peserta IDEANATION 2024.png",
+     "bytes": 1402697,
+     "ext": "png",
+     "w": 2000,
+     "h": 1414,
+     "aspect": 1.414,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Stephen Jonathan Onggowarsito mewarnai.pdf",
+     "bytes": 93706,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Stephen Jonathan Onggowarsito.pdf",
+     "bytes": 2192407,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Stephen Jonathan Onggowarsito.png",
+     "bytes": 1890522,
+     "ext": "png",
+     "w": 2000,
+     "h": 1414,
+     "aspect": 1.414,
+     "orientation": "landscape"
+    },
+    {
+     "name": "Stephen Jonathan.pdf",
+     "bytes": 322203,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "e-Sertifikat Lomba Tiktok STIKES Nani Hasanuddin Stephen Jonathan Onggowarsito.pdf",
+     "bytes": 240428,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "sertifikat Applied Data Science with Python - Level 2.pdf",
+     "bytes": 122182,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "sertifikat data analysis with python.pdf",
+     "bytes": 245778,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "sertifikat data visualization woth python.pdf",
+     "bytes": 247578,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "sertifikat python 101 with python.pdf",
+     "bytes": 253393,
+     "ext": "pdf",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    }
+   ]
+  },
+  "Video Design Projects": {
+   "count": 31,
+   "bytes": 8803733481,
+   "by_ext": {
+    "mp4": 27,
+    "m4v": 1,
+    "mkv": 3
+   },
+   "by_orientation": {},
+   "items": [
+    {
+     "name": "3.mp4",
+     "bytes": 18491181,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "3cfbd5940b7b0d238001e0aaae99bc40.mp4",
+     "bytes": 6341525,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "ADS 1.mp4",
+     "bytes": 72763307,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "ADS FANTASTIC 4.mp4",
+     "bytes": 177191761,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Chinese Project Minecraft Animation.mp4",
+     "bytes": 206111607,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Iklan Makanan Selling Day.mp4",
+     "bytes": 122189195,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "MINECRAFT ANIMATION TIKTOK EDIT.mp4",
+     "bytes": 60716041,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Matcha Ngaduk.mp4",
+     "bytes": 30058665,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Matcha Stop Motion 2.mp4",
+     "bytes": 19881857,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "SG1P#5  New Me A Purposeful Future - SMA Kristen Gloria 1 Official (1080p, h264).mp4",
+     "bytes": 445869727,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Snap-Insta.to_AQP5NcOeVqBmT-N3jP90Wh5lQ3vJZTVXCH1vmVuzn50395bT9--d923cLV36GlQy4vjc304oDI9MI8tyJw7Kf9OGzr5taAEWAISzJ10.mp4",
+     "bytes": 5437841,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Stereo Love X On The Floor Fixed 2.m4v",
+     "bytes": 285448215,
+     "ext": "m4v",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "T-shirt (1) design FAIL.mkv",
+     "bytes": 1346411,
+     "ext": "mkv",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "T-shirt (2) design FAIL.mkv",
+     "bytes": 1376766,
+     "ext": "mkv",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "T-shirt (3) design FAIL.mkv",
+     "bytes": 1114210,
+     "ext": "mkv",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Tugas drama bahasa indonesia-003-001.mp4",
+     "bytes": 3997255777,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "VID-20211229-WA0000.mp4",
+     "bytes": 5976526,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "VID-20220308-WA0014.mp4",
+     "bytes": 13336138,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "VID-20220519-WA0012.mp4",
+     "bytes": 7468461,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "Vidio backrooms part 1.mp4",
+     "bytes": 42969260,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "a1423bcfa147419c895ce203898350b3.mp4",
+     "bytes": 8989772,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "aab7ade36abfba94d73ef34242666d5b.mp4",
+     "bytes": 9661494,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "benteng jadi 1.mp4",
+     "bytes": 1085085911,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "benteng jadi 2.mp4",
+     "bytes": 1152024570,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "daed3380ee91facbd3487e236838946c.mp4",
+     "bytes": 12578680,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "fa837e0168435e6a677d9adc7cfddf56.mp4",
+     "bytes": 25156454,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "inside the backrooms shorts edited.mp4",
+     "bytes": 512028855,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "lv_0_20220321083310.mp4",
+     "bytes": 206111607,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "lv_0_20220409180140.mp4",
+     "bytes": 90429374,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "renang ads .mp4",
+     "bytes": 40336044,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    },
+    {
+     "name": "vidio backrooms part 2.mp4",
+     "bytes": 139986249,
+     "ext": "mp4",
+     "w": null,
+     "h": null,
+     "aspect": null,
+     "orientation": null
+    }
+   ]
+  }
+ }
+}

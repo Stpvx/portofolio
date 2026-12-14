@@ -1,0 +1,100 @@
+/* Design tokens: High-Contrast Cyberpunk-Editorial system. */
+
+:root {
+  /* Core palette */
+  --ink: #050507; /* Deep Obsidian Void */
+  --panel: #0e1015; /* Elevated Carbon Panel */
+  --paper: #f8fafc; /* Crisp Cyber White */
+  --muted: #cbd5e1; /* High-Contrast Silver */
+  --signal: #00f0ff; /* Cyber Cyan, primary accent */
+  --signal-2: #ff4d00; /* Signal Orange, secondary highlight */
+
+  /* Derived surfaces */
+  --ink-soft: #101218;
+  --ink-line: rgba(248, 250, 252, 0.12);
+  --cyan-dim: rgba(0, 240, 255, 0.14);
+  --orange-dim: rgba(255, 77, 0, 0.14);
+  --neon-grid: rgba(0, 240, 255, 0.18);
+
+  /* Fluid type scale */
+  --step--2: clamp(0.62rem, 0.6rem + 0.1vw, 0.7rem);
+  --step--1: clamp(0.78rem, 0.75rem + 0.16vw, 0.9rem);
+  --step-0: clamp(1rem, 0.95rem + 0.26vw, 1.16rem);
+  --step-1: clamp(1.19rem, 1.1rem + 0.42vw, 1.47rem);
+  --step-2: clamp(1.42rem, 1.29rem + 0.62vw, 1.84rem);
+  --step-3: clamp(1.68rem, 1.49rem + 0.94vw, 2.28rem);
+  --step-4: clamp(2rem, 1.73rem + 1.36vw, 2.88rem);
+  --step-5: clamp(2.38rem, 2rem + 1.92vw, 3.58rem);
+  --step-6: clamp(2.83rem, 2.32rem + 2.58vw, 4.46rem);
+  --step-7: clamp(3.37rem, 2.68rem + 3.44vw, 5.56rem);
+  --step-8: clamp(4rem, 3.08rem + 4.6vw, 6.92rem);
+
+  /* Type families (wired to next/font variables in layout.tsx) */
+  --font-display: var(--font-anton), "Anton", "Arial Narrow", sans-serif;
+  --font-sans: var(--font-archivo), "Archivo", system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+
+  /* Space */
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --section: clamp(4rem, 10vw, 9rem);
+  --stack: clamp(0.75rem, 1.5vw, 1.25rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-swiss: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur-base: 420ms;
+  --dur-slow: 900ms;
+
+  /* Layout */
+  --max-width: 1440px;
+  --hud: 10;
+  --canvas: 0;
+}
+
+/* Swiss grid helpers */
+.grid-swiss {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+}
+
+@media (max-width: 767px) {
+  .grid-swiss {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Scanline overlay: CRT banding for cyber frames (parent must be relative). */
+.scanlines::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.1;
+  z-index: 1;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 3px,
+    rgba(0, 0, 0, 0.22) 3px,
+    rgba(0, 0, 0, 0.22) 4px
+  );
+}
+
+/* Neon glow text */
+.glow-cyan {
+  text-shadow: 0 0 18px rgba(0, 240, 255, 0.55), 0 0 42px rgba(0, 240, 255, 0.25);
+}
+
+.glow-orange {
+  text-shadow: 0 0 18px rgba(255, 77, 0, 0.55), 0 0 42px rgba(255, 77, 0, 0.25);
+}
+
+/* Neon grid hairline */
+.neon-grid {
+  background-image: linear-gradient(to right, var(--neon-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--neon-grid) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at 50% 40%, black 10%, transparent 72%);
+}
